@@ -1,0 +1,26 @@
+/* Smooth scroll saat klik navigasi */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Mengatur tinggi gambar Carousel dan overlay gelap agar teks terbaca */
+.carousel-img {
+    height: 75vh;
+    min-height: 400px;
+    object-fit: cover;
+    filter: brightness(50%);
+}
+
+.carousel-caption {
+    bottom: 22%;
+}
+
+/* Efek hover ringan pada kartu portofolio */
+.portfolio-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
